@@ -1,0 +1,119 @@
+<?xml version="1.0" ?>
+<manifest identifier="O6e8Yxy758OnpWWBh2O2nF-sHYcURFN-5d-uosUk" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location> 
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>Overview of Cloud Computing</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>Overview of Cloud Computing</title>
+        <adlcp:datafromlms>eyJjcHYiOiI1ZC11b3NVayIsInJsZCI6ZmFsc2V9</adlcp:datafromlms>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      <!-- SCORMDRIVER STUFF -->
+      <file href="scormdriver/indexAPI.html" />
+      <file href="scormdriver/preloadIntegrity.js" />
+      <file href="scormdriver/driverOptions.js" />
+      <file href="scormdriver/AICCComm.html" />
+      <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      <file href="scormdriver/auto-scripts/CourseExit.js" />
+      <file href="scormdriver/blank.html" />
+      <file href="scormdriver/goodbye.html" />
+      <file href="scormdriver/scormdriver.js" />
+      <file href="scormdriver/browsersniff.js" />
+
+      <!-- RUNTIME COMMON STUFF -->
+      <file href="scormcontent/index.html" />
+
+      
+        <file href="scormcontent/lib/fonts/icomoon.ttf"/>
+        <file href="scormcontent/lib/fonts/icomoon.woff"/>
+
+        <file href="scormcontent/lib/icomoon.css"/>
+        <file href="scormcontent/lib/player-0.0.11.min.js"/>
+        <file href="scormcontent/lib/lzwcompress.js"/>
+      
+
+      <!-- FRONTEND BUNDLE ASSETS -->
+      <file href="scormcontent/lib/rise/c9270a27.js" />
+<file href="scormcontent/lib/rise/2ed4ce75.css" />
+<file href="scormcontent/lib/rise/693af079.js" />
+<file href="scormcontent/lib/rise/543a249d.css" />
+<file href="scormcontent/lib/rise/36af4d9c.js" />
+<file href="scormcontent/lib/rise/51713088.js" />
+<file href="scormcontent/lib/rise/8a3bdb69.js" />
+<file href="scormcontent/lib/rise/6e309c31.js" />
+<file href="scormcontent/lib/rise/db85f2af.js" />
+<file href="scormcontent/lib/rise/85d1a805.js" />
+<file href="scormcontent/lib/rise/14dc54f9.js" />
+<file href="scormcontent/lib/rise/c5e87f97.js" />
+<file href="scormcontent/lib/rise/4eb0fb36.js" />
+<file href="scormcontent/lib/rise/ccdec15f.js" />
+<file href="scormcontent/lib/rise/0bcec83e.js" />
+<file href="scormcontent/lib/rise/6042b8ee.js" />
+<file href="scormcontent/lib/rise/d748010f.js" />
+<file href="scormcontent/lib/rise/7c2963ab.js" />
+<file href="scormcontent/lib/learn_dist/entry.js" />
+<file href="scormcontent/lib/learn_dist/5023a180.js" />
+<file href="scormcontent/lib/learn_dist/14ac1003.css" />
+<file href="scormcontent/lib/learn_dist/7d8ce278.js" />
+<file href="scormcontent/lib/mondrian/entry.js" />
+<file href="scormcontent/lib/mondrian/d7a3e0db.js" />
+<file href="scormcontent/lib/mondrian/24c1912c.js" />
+<file href="scormcontent/lib/mondrian/be16b5a9.js" />
+<file href="scormcontent/lib/mondrian/09e37aee.js" />
+<file href="scormcontent/lib/mondrian/196251cf.js" />
+<file href="scormcontent/lib/sandbox/sandbox.html" />
+<file href="scormcontent/lib/sandbox/2adcc480.js" />
+<file href="scormcontent/lib/sandbox/4adfab46.css" />
+
+
+      <!-- RUNTIME CONTENT STUFF -->
+      <file href="scormcontent/lib/fonts/Poppins-BoldItalic.woff" />
+<file href="scormcontent/lib/fonts/Poppins-Bold.woff" />
+<file href="scormcontent/lib/fonts/Poppins-SemiBoldItalic.woff" />
+<file href="scormcontent/lib/fonts/Poppins-SemiBold.woff" />
+<file href="scormcontent/lib/fonts/Poppins-Italic.woff" />
+<file href="scormcontent/lib/fonts/Poppins-Regular.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Regular.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Light.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Italic.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Bold.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Black.woff" />
+<file href="scormcontent/assets/btdNRmhweo6xoYpG.jpg" />
+<file href="scormcontent/assets/2-01.jpg" />
+<file href="scormcontent/assets/New%20Color_Icon1.png" />
+<file href="scormcontent/assets/i1Pm7S/mountains.jpg" />
+<file href="scormcontent/assets/New%20Color_Icon2.png" />
+<file href="scormcontent/assets/New%20Color_Icon3.png" />
+<file href="scormcontent/assets/New%20Color_Icon4.png" />
+<file href="scormcontent/assets/New%20Color_Icon5.png" />
+<file href="scormcontent/assets/New%20Color_Icon6.png" />
+<file href="scormcontent/assets/key%20properties%20of%20cloud%20computing.png" />
+<file href="scormcontent/assets/Resource%20Pooling.png" />
+<file href="scormcontent/assets/On-Demand%20Self-Service.png" />
+<file href="scormcontent/assets/Easy%20Maintenance.png" />
+<file href="scormcontent/assets/Scalability%20and%20Rapid%20Elasticity.png" />
+<file href="scormcontent/assets/Economical.png" />
+<file href="scormcontent/assets/Measured%20and%20Reporting%20Service.png" />
+<file href="scormcontent/assets/Security.png" />
+<file href="scormcontent/assets/Automation.png" />
+<file href="scormcontent/assets/Resiliency%20and%20Availability.png" />
+<file href="scormcontent/assets/Large%20Network%20Access.png" />
+<file href="scormcontent/assets/myOsNi4oyRvDVH2G.png" />
+
+    </resource>
+  </resources>
+</manifest>
